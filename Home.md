@@ -8,9 +8,6 @@ Para poder hacer la conversión, ejecuta el archivo .py dentro de la carpeta con
 Edita el template con algun programa de edición de imagenes, como Gimp para ponerla a tu gusto, con los datos que necesites. Acuerdate de ajustar la posicion de estos datos y como se muestran.
 
 
-## TEMPLATE
-![](https://i.ibb.co/vxzsYcN/template.png)
-
 ## ARCHIVO ORIGEN
 * ![](https://i.ibb.co/9tQB6nB/Captura.png)
 * Puede manejar grandes cantidades de datos:
@@ -23,6 +20,10 @@ Edita el template con algun programa de edición de imagenes, como Gimp para pon
 
 **TODOS LOS DATOS PERSONALES HAN SIDO CENSURADOS**
 
+
+## TEMPLATE
+![](https://i.ibb.co/vxzsYcN/template.png)
+
 ***
 
 ENGLISH: 
@@ -32,5 +33,3 @@ In order to do the conversion, run the .py file inside the folder with the data.
 
 Edit the template with an image editing program, such as Gimp to put it to your liking, with the data you need. Remember to adjust the position of this data and how it is displayed.
 
-## TEMPLATE
-![](https://i.ibb.co/vxzsYcN/template.png)
